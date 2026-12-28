@@ -1,0 +1,1257 @@
+.overlay {
+    height: 0%;
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0, 0.9);
+    overflow-y: hidden;
+    transition: 0.5s;
+  }
+  
+  .overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .overlay a:hover, .overlay a:focus {
+    color: #f1f1f1;
+  }
+  
+  .overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+  }
+body {
+    overflow-x: hidden;
+    margin: 0;
+}
+.flex {
+    display: flex;
+}
+.flex1{
+    display: flex;
+    gap:8px;
+    position: absolute;
+    margin-top: 48px;
+    margin-left: 64px;
+}
+.crno{
+    background: #000000;
+    height: 1.11011803150177px;
+    width: 26px;
+}
+  .divl{
+    display: flex;
+    flex-direction: column;
+    margin-top: 3px;
+    gap:2.8px;
+    height: 8.93043041229248px;
+    width: 26px;
+  }
+  .dva h1{
+    margin-left: 0px;
+}
+.menu1{
+    margin: 0;
+    font-family: 'Clash Display';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 100%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.21em;
+    color: #000000;
+}
+
+nav{
+    width: 1920px;
+    height: 108px;
+}
+.menu{
+    margin-top: 48px;
+    margin-left: 64px;
+}
+.logo{
+    margin-top: 26px;
+margin-left: auto;
+margin-right: auto;
+    width: 98.5px;
+height: 40px;
+}
+
+
+
+
+
+.sec1{
+    margin-top: 128px;
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    height: 224px;
+}
+.shiny{
+    position: absolute;
+    width: 76.13px;
+    height: 70.32px;
+    left: 1313px;
+    top: 174px;
+
+}
+.druga{
+    width:92px;
+    height: 91px;
+    margin-bottom: auto;
+    margin-top: auto;
+}
+.prvi{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0px;
+    width: fit-content;
+    height: 224px;
+}
+.prvi h1{
+    margin: 0;
+    width: fit-content;
+    height: 112px;
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 112px;
+    line-height: 100%;
+    text-align: center;
+    letter-spacing: 0.03em;
+    color: #000000;
+}
+.jedan{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    padding: 0px;
+    gap: 16px;
+    width: fit-content;
+    height: 112px;
+}
+.dva{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    padding: 0px;
+    gap: 16px;
+
+    width: fit-content;
+    height: 112px;
+}
+.sl{
+    width: 290px;
+    height: 92px;
+    margin-bottom: auto;
+    margin-top: auto;
+}
+
+.sec2{
+    margin-top: 180px;
+    margin-left: 282px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap:128px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 968px;
+    height: 2113px;
+
+}
+.dil{
+    margin-bottom: 128px;
+}
+.sec2 h6{
+    width: 968px;
+height: 12px;
+
+margin: 0;
+/* Desktop/Eyebrown */
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+/* identical to box height, or 12px */
+
+text-align: center;
+letter-spacing: 0.23em;
+text-transform: uppercase;
+
+/* Primary Colors/Medium Gray */
+
+color: #838383;
+}
+.sec2 h3{
+    width: 968px;
+height: 52px;
+margin-top: 20px;
+    margin-bottom: 20px;
+/* Desktop/h3 */
+
+font-family: 'Rische';
+font-style: normal;
+font-weight: 400;
+font-size: 38px;
+line-height: 52px;
+/* identical to box height, or 137% */
+
+text-align: center;
+
+/* Primary Colors/Black */
+
+color: #000000;
+}
+.dil5{
+    margin-bottom: 128px;
+}
+.sec2 p{
+    width: 968px;
+
+margin:0px;
+/* Desktop/p1 */
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 300;
+font-size: 15px;
+line-height: 180%;
+/* or 27px */
+
+
+/* Primary Colors/Black */
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+}
+
+
+.tri{
+    margin-top: 180px;
+    width: 1168px;
+    height: 466px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.tri h6{
+    margin-top: 0;
+    margin-bottom: 0;
+/* Desktop/Eyebrown */
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+/* identical to box height, or 12px */
+
+letter-spacing: 0.23em;
+text-transform: uppercase;
+
+/* Primary Colors/Blue */
+
+color: #0047FF;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+}
+.tri h2{
+    margin-top: 16px;
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 54px;
+    line-height: 110%;
+    /* or 59px */
+    
+    
+    /* Primary Colors/Black */
+    
+    color: #000000;
+    
+    
+    /* Inside auto layout */
+    
+    flex: none;
+    order: 1;
+    align-self: stretch;
+    flex-grow: 0;
+}
+
+.divTri{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 64px;
+
+}
+.divTriS{
+display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+gap:32px;
+flex: none;
+order: 1;
+flex-grow: 0;
+}
+.tekst1{
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 8px;
+
+    width: 568px;
+    height: 256px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(360deg, rgba(0, 0, 0, 0.7) -8.28%, rgba(0, 0, 0, 0) 57.23%), 
+    url(/Drugi/img/TravelTips.svg);
+    
+}
+.tekst1 h5{
+margin: 0;
+/* Desktop/Eyebrown */
+
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+/* identical to box height, or 12px */
+
+letter-spacing: 0.23em;
+text-transform: uppercase;
+
+/* Primary Colors/White */
+
+color: #FFFFFF;
+margin-top: 164px;
+    margin-left: 40px;
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+.tekst1 h4{
+    margin-bottom: 0;
+    margin-right: 0;
+    margin-top: 0;
+    margin-left: 40px;
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 600;
+font-size: 32px;
+line-height: 100%;
+/* identical to box height, or 32px */
+
+letter-spacing: 0.03em;
+
+/* Primary Colors/White */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+.tekst2{
+    
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 8px;
+
+
+    width: 568px;
+    height: 256px;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.2)), linear-gradient(360deg, rgba(0, 0, 0, 0.7) -8.28%, rgba(0, 0, 0, 0) 57.23%), 
+    url(/Drugi/img/PrivacyPolicy.svg);
+
+}
+.tekst2 h5{
+margin: 0;
+/* Desktop/Eyebrown */
+margin-top: 164px;
+    margin-left: 40px;
+font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+/* identical to box height, or 12px */
+
+letter-spacing: 0.23em;
+text-transform: uppercase;
+
+/* Primary Colors/White */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+.tekst2 h4{
+    margin-left: 40px;
+    margin-bottom: 0;
+    margin-right: 0;
+    margin-top: 0;
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 600;
+font-size: 32px;
+line-height: 100%;
+/* identical to box height, or 32px */
+
+letter-spacing: 0.03em;
+
+/* Primary Colors/White */
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+
+
+.four{
+    margin-top: 180px;
+    width: 1920px;
+    height: 100vh;
+    background-color: rgba(1, 49, 170, 0.8);
+    backdrop-filter: blur(40px);
+}
+
+.donji{
+    margin-top: 120px;
+    margin-left:373px;
+}
+.zadnje{
+    height: 215px;
+width: 1173px;
+
+    margin-top: 180px;
+    margin-left:363px;
+    display: flex;
+    flex-direction: row;
+}
+.zadnje h3{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 400;
+font-size: 36px;
+line-height: 130%;
+/* or 47px */
+margin-top: 0px;
+    margin-bottom: 20px;
+
+color: #FFFFFF;
+}
+.zadnje ul{
+    padding: 0;
+    margin-top: 0px;
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 25px;
+    line-height: 170%;
+    color: #FFFFFF;
+    list-style: none;
+}
+.zadnje p{
+    font-family: 'Work Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 21px;
+    letter-spacing: 0.27em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-top: 0px;
+}
+.prvo{
+    width: 296px;
+}
+.drugo{
+    margin-left:240px;
+}
+.trece{
+    width:215px;
+    margin-left:275px;
+}
+.zadnje2{
+    margin-left:370px;
+    margin-top:180px;
+    display: flex;
+    flex-direction: row;
+}
+.zadnje2 h4{
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+.ono{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 60px;
+    margin-left: 395px;
+}
+.ono h5{
+    font-family: 'Work Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 25px;
+    /* identical to box height, or 250% */
+    
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    margin-top: 0px;
+    margin-bottom: 0;
+    color: #FFFFFF;
+}
+.zadnje2::before{
+    content: " ";
+    position: absolute;
+    width:1166px;
+    top:73%;
+    border: 1px solid #4B68B1;
+}
+
+ @media only screen and (max-width: 1440px) {
+    nav {
+        width: 1440px;
+    }
+    .sec1 {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .shiny{
+        left: 1081px;
+    }
+    .sec2{
+        width: 968px;
+        height: 2113px;
+    }
+    .four {
+        width: 1440px;
+    }
+    .zadnje{
+        margin-left: 131px;
+    }
+    .zadnje2::before {
+        top: 80%;
+    }
+    .donji{
+        margin-left:131px
+    }
+    .zadnje2{
+        margin-left: 138px;
+    }
+ }
+ @media only screen and (max-width: 1024px) {
+    nav {
+        width: 1024px;
+    }
+    .sec1 {
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .shiny{
+        left: 881px;
+    }
+    .sec2{
+        width: 968px;
+        height: 2140px;
+    }
+    .sec2 p{
+        width: 814px;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 0;
+        margin-bottom: 0px;
+    }
+    .tri{
+        width: 752px;
+    }
+    .tekst1{
+        width:360px;
+        background-position: center;
+    }
+    .tekst2{
+        width:360px;
+        background-position: center;
+    }
+    .four {
+        width: 1024px;
+    }
+    .zadnje{
+        margin-left: 131px;
+        width: 752px;
+    }
+    .drugo{
+        margin-left: 100px;
+    }
+    .trece{
+        margin-left: 115px;
+    }
+    .zadnje2::before {
+        left: 9.58%;
+    }
+    .donji{
+        margin-left:131px
+    }
+    .zadnje2{
+        margin-left: 138px;
+        width: 752px;
+    }
+    .ono{
+        margin-left: 260px;
+    }
+    .zadnje2::before {
+        left: 12.58%;
+        width: 752px;
+    }
+ }
+
+ @media only screen and (max-width: 768px) {
+    nav {
+        width: 768px;
+    }
+    .prvi{
+        width: 632px;
+    }
+    .prvi h1 {
+        width: fit-content;
+        height: 84px;
+        font-weight: 300;
+        font-size: 80px;
+
+    }
+    .sl {
+        width: 154px;
+        height: 92px;
+    }
+    .jedan{
+        width: fit-content;
+        height: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .dva{
+        width: fit-content;
+        height: 75px;
+    }
+    .druga {
+        width: 60px;
+        height: 60px;
+        margin-bottom: auto;
+    margin-top: auto;
+    }
+    
+    .sec1 {
+        margin-left: 64px;
+        width: 632px;
+    }
+    .shiny{
+        top:210px;
+        left: 600px;
+    }
+    .sec2{
+        width: 632px;
+        height: 2444px;
+    }
+    .sec2 h3{
+        width: 632px;
+    }
+    .sec2 h6{
+        width: 632px;
+    }
+    .sec2 p{
+        width: 632px;
+    }
+    .tri{
+        width: 568px;
+        height: 880px;
+    }
+    .divTri {
+        gap: 32px;
+    }
+    .divTriS {
+        flex-direction: column;
+    }
+    .tekst1{
+        width:568px;
+        background-position: center;
+    }
+    .tekst2{
+        width:568px;
+        background-position: center;
+    }
+    .four {
+        width: 768px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 64px;
+        width: 632px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 7.58%;
+        top:71.72%;
+        width: 632px;
+    }
+    .donji{
+        margin-left:64px
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 64px;
+        width: 632px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+ }
+
+ @media only screen and (max-width: 425px) {
+    .overlay {overflow-y: auto;}
+  .overlay a {font-size: 20px}
+  .overlay .closebtn {
+  font-size: 40px;
+  top: 15px;
+  right: 35px;
+  }
+    .flex1 {
+        margin-top: 32px;
+        margin-left: 24px;
+    }
+    .logo{
+        margin-top: 16px;
+    }
+    nav {
+        width: 425px;
+        height: 76px;
+    }
+    .prvi{
+        width: 360px;
+        height: 120px;
+    }
+    .prvi h1 {
+        width: fit-content;
+        height: 60px;
+        font-weight: 300;
+        font-size: 56px;
+
+    }
+    .menu1{
+        font-size: 0px;
+    }
+    .jedan{
+        width: fit-content;
+        height: 60px;
+    }
+    .dva{
+        width: fit-content;
+        height: 60px;
+    }
+    .druga {
+        width: 42px;
+        height: 42px;
+        margin-bottom: auto;
+    margin-top: auto;
+    }
+    .sl {
+        width: 90px;
+        height: 42px;
+    }
+    .sec1 {
+        margin-top: 96px;
+        margin-right: auto;
+        margin-left: auto;
+        width: 360px;
+        height: 120px;
+    }
+    .shiny {
+        top: 154px;
+        left: 352px;
+        width: 45px;
+        height: 41px;
+    }
+    .sec2{
+        width: 360px;
+        height: 3524px;
+        margin-top: 128px;
+    }
+    .sec2 h3{
+        width: 360px;
+        font-size: 36px;
+        height: 86px;
+    }
+    .sec2 h6{
+        width: 360px;
+    }
+    .sec2 p{
+        width: 360px;
+    }
+    .tri{
+        width: 360px;
+        height: 770px;
+    }
+    .divTri {
+        gap: 32px;
+    }
+    .divTriS {
+        flex-direction: column;
+    }
+    .tekst1{
+        width:360px;
+        background-position: center;
+    }
+    .tekst2{
+        width:360px;
+        background-position: center;
+    }
+    .four {
+        width: 425px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 30px;
+        width: 360px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 3.58%;
+        top:71.72%;
+        width: 360px;
+    }
+    .donji{
+        margin-left: 30px;
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 30px;
+        width: 360px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+ }
+ @media only screen and (max-width: 375px) {
+    nav {
+        width: 375px;
+    }
+    .prvi{
+        width: 327px;
+        height: 120px;
+    }
+    .flex1 {
+        margin-left: 24px;
+    }
+    .prvi h1 {
+        width: fit-content;
+        height: 60px;
+        font-weight: 300;
+        font-size: 52px;
+
+    }
+    .menu1{
+        font-size: 0px;
+    }
+    .jedan{
+        width: fit-content;
+        height: 60px;
+    }
+    .dva{
+        width: fit-content;
+        height: 60px;
+    }
+    .druga {
+        width: 40px;
+        height: 40px;
+        margin-bottom: auto;
+    margin-top: auto;
+    }
+    .sl {
+        width: 82px;
+        height: 40px;
+        
+    }
+    .sec1 {
+        margin-top: 96px;
+        margin-right: auto;
+        margin-left: auto;
+        width: 327px;
+        height: 120px;
+    }
+    .shiny {
+        top: 154px;
+        left: 310px;
+        width: 45px;
+        height: 41px;
+    }
+    .sec2{
+        width: 327px;
+        height: 3686px;
+        margin-top: 128px;
+    }
+    .sec2 h3{
+        width: 327px;
+        font-size: 36px;
+        height: 86px;
+    }
+    .sec2 h6{
+        width: 327px;
+    }
+    .sec2 p{
+        width: 327px;
+    }
+    .tri{
+        width: 327px;
+        height: 770px;
+    }
+    .tri h2{
+        font-size: 42px;
+        height: 92px;
+    }
+    .divTri {
+        gap: 32px;
+    }
+    .divTriS {
+        flex-direction: column;
+    }
+    .tekst1{
+        width: 327px;
+        background-position: center;
+    }
+    .tekst1 h5{
+        width: 263px;
+        height: 12px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .tekst1 h4{
+        margin-left: auto;
+        margin-right: auto;
+        width: 263px;
+        height: 64px;
+    }
+
+    .tekst2{
+        width: 327px;
+        background-position: center;
+    }
+    .tekst2 h5{
+        width: 263px;
+        height: 12px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .tekst2 h4{
+        margin-left: auto;
+        margin-right: auto;
+        width: 263px;
+        height: 64px;
+    }
+    .four {
+        width: 375px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 24px;
+        width: 327px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 3.58%;
+        top:71.72%;
+        width: 327px;
+    }
+    .donji{
+        margin-left: 24px;
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 24px;
+        width: 327px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+ }
+
+ @media only screen and (max-width: 320px) {
+    nav {
+        width: 320px;
+    }
+    .prvi{
+        width: 272px;
+        height: 120px;
+    }
+    .flex1 {
+        margin-left: 24px;
+    }
+    .prvi h1 {
+        width: fit-content;
+        height: 52px;
+        font-weight: 300;
+        font-size: 44px;
+
+    }
+    .dva h1{
+    }
+    .menu1{
+        font-size: 0px;
+    }
+    .jedan{
+        width: fit-content;
+        height: 60px;
+    }
+    .dva{
+        width: fit-content;
+        height: 60px;
+    }
+    .druga {
+        width: 40px;
+        height: 40px;
+        margin-bottom: auto;
+    margin-top: auto;
+    }
+    .sl {
+        width: 82px;
+        height: 40px;
+        
+    }
+    .sec1 {
+        margin-top: 96px;
+        margin-right: auto;
+        margin-left: auto;
+        width: 272px;
+        height: 120px;
+    }
+    .shiny {
+        top: 155px;
+        left: 261px;
+        width: 45px;
+        height: 41px;
+    }
+    .sec2{
+        width: 272px;
+        height: 4253px;
+        margin-top: 128px;
+    }
+    .sec2 h3{
+        width: 272px;
+        font-size: 36px;
+        height: 86px;
+    }
+    .sec2 h6{
+        width: 272px;
+    }
+    .sec2 p{
+        width: 272px;
+    }
+    .tri{
+        width: 272px;
+        height: 770px;
+    }
+    .tri h2{
+        font-size: 42px;
+        height: 92px;
+    }
+    .divTri {
+        gap: 32px;
+    }
+    .divTriS {
+        flex-direction: column;
+    }
+    .tekst1{
+        width: 272px;
+        background-position: center;
+    }
+    .tekst1 h5{
+        width: 224px;
+        height: 12px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .tekst1 h4{
+        margin-left: auto;
+        margin-right: auto;
+        width: 224px;
+        height: 64px;
+    }
+
+    .tekst2{
+        width: 272px;
+        background-position: center;
+    }
+    .tekst2 h5{
+        width: 224px;
+        height: 12px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .tekst2 h4{
+        margin-left: auto;
+        margin-right: auto;
+        width: 224px;
+        height: 64px;
+    }
+    .four {
+        width: 320px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 24px;
+        width: 272px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 3.58%;
+        top:71.72%;
+        width: 272px;
+    }
+    .donji{
+        margin-left: 24px;
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 24px;
+        width: 272px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+ }

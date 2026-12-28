@@ -1,0 +1,2706 @@
+html{
+    scroll-behavior: smooth;
+}
+.hideScroll{
+    overflow-y: hidden;
+}
+.drugo li:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.ono h5:hover{
+    text-decoration: underline;
+    cursor: pointer;
+}
+.overlay {
+    height: 0%;
+    width: 100%;
+    position: fixed;
+    z-index: 1;
+    top: 0;
+    left: 0;
+    background-color: rgb(0,0,0);
+    background-color: rgba(0,0,0, 0.9);
+    overflow-y: hidden;
+    
+    transition: 0.5s;
+  }
+  
+  .overlay-content {
+    position: relative;
+    top: 25%;
+    width: 100%;
+    text-align: center;
+    margin-top: 30px;
+  }
+  
+  .overlay a {
+    padding: 8px;
+    text-decoration: none;
+    font-size: 36px;
+    color: #818181;
+    display: block;
+    transition: 0.3s;
+  }
+  
+  .overlay a:hover, .overlay a:focus {
+    color: #f1f1f1;
+  }
+  
+  .overlay .closebtn {
+    position: absolute;
+    top: 20px;
+    right: 45px;
+    font-size: 60px;
+  }
+.flex {
+    display: flex;
+}
+.divE{
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    padding: 6px 48px;
+    gap: 10px;
+    width: 271px;
+    height: 58px;
+    border: 1px solid #FFFFFF;
+    flex: none;
+    order: 1;
+    flex-grow: 0;
+}
+.divE h3{
+    font-family: 'Satoshi';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 18px;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.24em;
+    color: #FFFFFF;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+}
+.flex1{
+    display: flex;
+    gap:8px;
+    position: absolute;
+    margin-top: 48px;
+    margin-left: 64px;
+}
+.white{
+    background: #FFFFFF;;
+    height: 1.11011803150177px;
+    width: 26px;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25)) drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+  .divl{
+    display: flex;
+    flex-direction: column;
+    margin-top: 3px;
+    gap:2.8px;
+    height: 8.93043041229248px;
+    width: 26px;
+  }
+.menu1{
+    margin: 0;
+    font-family: 'Clash Display';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 100%;
+    display: flex;
+    align-items: center;
+    letter-spacing: 0.21em;
+    color: #FFFFFF;
+    filter: drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25)) drop-shadow(0px 4px 4px rgba(0, 0, 0, 0.25));
+}
+nav{
+    width: 1920px;
+    height: 108px;
+}
+.menu{
+    margin-top: 48px;
+    margin-left: 64px;
+}
+.logo{
+    margin-top: 26px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 98.5px;top: 1178px;
+    height: 40px;
+}
+body{
+    overflow-x: hidden;
+    margin:0;
+    width: 1920px;
+    max-width: 1920px;
+}
+.section1{
+    background: rgba(0, 0, 0, 0.4);
+    background-image: url(/Peti/img/backgroud.svg);
+    background-blend-mode: darken;
+    height: 100vh;
+    background-size: cover;
+    background-position-x: center;
+}
+.div1{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0px;
+    width: 846px;
+    height: 120px;
+    margin-top: 244px;
+    margin-left: 138px;
+}
+.div33{
+    display: flex;
+    flex-direction: row;
+    width: 1783px;
+    height: 400px;
+    gap:0;
+    padding: 0;
+}
+.div1 h2{
+    width: 614px;
+    height: fit-content;
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 60px;
+    line-height: 100%;
+    letter-spacing: 0.03em;
+    color: #FFFFFF;
+    flex: none;
+    order: 0;
+    flex-grow: 0;
+    margin: 0;
+    margin-bottom: 24px;
+}
+.scroly{
+    position: absolute;
+    width: 15.83px;
+    height: 26px;
+    left: 50%;
+    right: 50%;
+    bottom: 0;
+    margin-bottom: 48px;
+}
+
+
+.div2{
+    display: flex;
+    flex-direction: column;
+    gap:80px;
+    margin-top: 163px;
+    margin-left: 181px;
+}
+.div3{
+    
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+padding: 0px;
+gap: 16px;
+width: 381px;
+height: 51px;
+}
+.div3 h4{
+    margin: 0;
+}
+.div2v2{
+display: flex;
+gap:24px;
+flex-direction: column;
+width: fit-content;
+margin-top: 80px;
+}
+.div31{
+        display: flex;
+        flex-direction: row;
+}
+.nav2{
+    display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 16px;
+width: fit-content;
+}
+.nav2 h2{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 54px;
+line-height: 110%;
+/* or 59px */
+display: flex;
+align-items: center;
+margin: 0;
+color: #000000;
+}
+.div2 h5{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 160%;
+/* or 22px */
+
+display: flex;
+align-items: center;
+letter-spacing: -0.01em;
+
+/* Primary Colors / Text Gray */
+
+color: #707070;
+margin: 0;
+}
+.div2 h4{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 18px;
+line-height: 160%;
+/* identical to box height, or 29px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+}
+.nav2 h5::after{
+    content: "";
+    position: absolute;
+    width: 668px;
+    height: 0px;
+    left: 181px;
+    margin-top: 100px;
+
+/* Primary Colors / Light Gray */
+
+border: 1px solid #E4E4E4;
+}
+.slika{
+    background-image: url(/Peti/img/slika11.svg);
+    width: 536px;
+    height: 713px;
+    margin-top: 0px;
+    margin-left: auto;
+    background-repeat: no-repeat;
+}
+
+
+
+
+.div4{
+    display: flex;
+    flex-direction: column;
+    gap:80px;
+}
+.div5{
+    margin-bottom: 16px;
+    margin-right: 0;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+padding: 0px;
+gap: 16px;
+width: 325px;
+height: 54px;
+}
+.div5 h5{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 160%;
+/* or 22px */
+
+display: flex;
+align-items: center;
+letter-spacing: -0.01em;
+
+/* Primary Colors / Text Gray */
+
+color: #707070;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 1;
+flex-grow: 0;
+margin: 0;
+}
+.nes{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+margin: 0;
+display: flex;
+align-items: center;
+letter-spacing: 0.03em;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+}
+.div6{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    
+}
+.nav3{
+    width: 668px;
+}
+.Basic{
+
+}
+.Basic h3{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+display: flex;
+align-items: center;
+letter-spacing: 0.03em;
+
+color: #000000;
+}
+.Basic h4{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: 0;
+}
+
+.Basic2{
+    display: flex;
+    flex-direction: row;
+    gap:110px;
+}
+.Basic3{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.Basic4{
+    width: 191px;
+    height: 26px;
+    display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+}
+.nav3 p{
+    margin: 0;
+}
+.nav3::before{
+    content: "";
+    position: absolute;
+    width: 668px;
+    height: 0px;
+    margin-top: -40px;
+/* Primary Colors / Light Gray */
+
+border: 1px solid #E4E4E4;
+}
+.nav3::after{
+    content: "";
+    position: absolute;
+    width: 668px;
+    height: 0px;
+    left: 181px;
+    margin-top: 40px;
+/* Primary Colors / Light Gray */
+
+border: 1px solid #E4E4E4;
+}
+.Basic::after{
+    content: "";
+    position: absolute;
+    width: 668px;
+    height: 0px;
+    left: 181px;
+    margin-top: 40px;
+/* Primary Colors / Light Gray */
+
+border: 1px solid #E4E4E4;
+}
+
+
+.tehnical{
+}
+.Item{
+    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    gap: 64px;
+}
+.items{
+    display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+width: 72px;
+height: 48px;
+}
+.items h4{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: 0;
+}
+.items h5{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 160%;
+/* or 22px */
+
+display: flex;
+align-items: center;
+letter-spacing: -0.01em;
+
+/* Primary Colors / Text Gray */
+
+color: #707070;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 1;
+flex-grow: 0;
+margin: 0;
+}
+.tehnical h3{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+display: flex;
+align-items: center;
+letter-spacing: 0.03em;
+
+color: #000000;
+margin: 0;
+}
+.tehnical::after{
+    content: "";
+    position: absolute;
+    width: 668px;
+    height: 0px;
+    left: 181px;
+    margin-top: 40px;
+/* Primary Colors / Light Gray */
+
+border: 1px solid #E4E4E4;
+}
+
+.Crew{
+
+}
+.Crew h3{
+    margin-top: 0;
+    margin-bottom: 40px;
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+display: flex;
+align-items: center;
+letter-spacing: 0.03em;
+
+color: #000000;
+}
+.Crew2{
+    display: flex;
+    flex-direction: row;
+    gap:110px;
+}
+.Crew3{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+.Crew4{
+    width: 191px;
+    height: 26px;
+    display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 16px;
+}
+.Crew h4{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: 0;
+}
+.Crew::after{
+    content: "";
+    position: absolute;
+    width: 536px;
+    height: 0px;
+    right: 0;
+/* Primary Colors / Light Gray */
+
+border: 2px dashed #FF0000;
+}
+
+.blueprint{
+    margin-top: 180px;
+    width: 1920px;
+}
+
+.brod{
+    display: flex;
+    width: 1553px;
+    height: 452px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.blueprint2{
+    margin-top: 64px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 0px;
+    gap: 48px;
+    width: 659px;
+    height: 24px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.sele1{transition: 0.3s;
+    opacity: 0.5;
+}
+.hide .sele1{
+    transition: 0.3s;
+    opacity: 1;
+}
+.sele2{transition: 0.3s;
+    opacity: 0.5;
+}
+.hide2 .sele2{transition: 0.3s;
+    opacity: 1;
+}
+.sele3{transition: 0.3s;
+    opacity: 0.5;
+}
+.hide3 .sele3{transition: 0.3s;
+    opacity: 1;
+}
+.hide4 .sele4{transition: 0.3s;
+    opacity: 1;
+}
+.sele4{transition: 0.3s;
+    opacity: 0.5;
+}
+.scroly:hover{
+    cursor: pointer;
+}
+.blueprint2 h4{
+    margin: 0;
+    width: 134px;
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+letter-spacing: 0.03em;
+color: #000000;
+flex: none;
+order: 1;
+flex-grow: 0;
+}
+.blueprint2 h4:hover{
+    cursor: pointer;
+}
+.flex1:hover{
+    cursor: pointer;
+}
+.sele1::before{
+    content: "";
+    margin-top: 42px;
+    position: absolute;
+    width: 112px;/*134*/
+    height: 0px;
+    margin-left:0px;
+    border: 1px solid #0047FF;
+    transition: 0.3s;
+}
+.hide .sele1::before {
+    margin-left:0px;
+    width: 112px;
+}
+.hide2 .sele1::before {
+    margin-left:180px;
+    width: 100px;
+}
+.hide3 .sele1::before {
+    margin-left:360px;
+}
+.hide4 .sele1::before {
+    width: 122px;
+    margin-left: 545px; 
+}
+.boats{
+    display: flex;
+    flex-direction: row;
+    gap: 32px;
+    
+}
+.brodS{
+    background-image: url(/Peti/img/brodS.svg);
+    width: 768px;
+height: 508px;
+}
+.brodS1{
+    background-image: url(/Peti/img/brodS1.svg);
+    width: 368px;
+height: 238px;
+}
+.brodS2{
+    background-image: url(/Peti/img/brodS2.svg);
+    width: 368px;
+height: 238px;
+}
+.boats2{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+.B{
+    margin-top: 180px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1168px;
+}
+.B h3{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 54px;
+line-height: 110%;
+/* or 59px */
+display: flex;
+align-items: center;
+
+color: #000000;
+}
+.all{
+    display: flex;
+flex-direction: row;
+align-items: center;
+padding-left: 16px;
+gap: 10px;
+width: 150px;
+height: 48px;
+margin-top: 170px;
+margin-left: 182px;
+background: #FFFFFF;
+}
+.all h5{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 500;
+font-size: 12px;
+line-height: 100%;
+/* identical to box height, or 12px */
+
+display: flex;
+align-items: center;
+letter-spacing: 0.23em;
+text-transform: uppercase;
+
+/* Primary Colors/Black */
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 1;
+flex-grow: 0;
+}
+
+.Ship{
+    width: 1160px;
+    display: flex;
+    flex-direction: row;
+    gap: 120px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.Ship h4{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+
+margin: 0;
+}
+.ah{
+    width: 1160px;
+    margin-left: auto;
+    margin-right: auto;
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 100%;
+/* identical to box height, or 24px */
+
+display: flex;
+align-items: center;
+letter-spacing: 0.03em;
+margin-top: 64px;
+margin-bottom: 40px;
+color: #000000;
+}
+
+.C{
+    width: 1168px;
+    margin-top: 180px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.C h3{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 54px;
+line-height: 110%;
+/* or 59px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+}
+.Cabins{
+    display: flex;
+    flex-direction: row;
+    gap:32px;
+}
+.Cabin{
+    display: flex;
+    flex-direction: column;
+    gap:64px;
+    padding: 0;
+}
+.Cabins1{
+    background-image: url(/Peti/img/Cabins1.svg);
+    width: 368px;
+    height: 220px;
+}
+.Cabins2{
+    background-image: url(/Peti/img/Cabins2.svg);
+    width: 368px;
+    height: 220px;
+}
+.Cabins3{
+    background-image: url(/Peti/img/Cabins3.svg);
+    width: 368px;
+    height: 220px;
+}
+.Cabin h4{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+/* identical to box height, or 26px */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: 0;
+}
+.Cabin h5{
+    font-family: 'Work Sans';
+font-style: normal;
+font-weight: 400;
+font-size: 14px;
+line-height: 160%;
+/* or 22px */
+
+display: flex;
+align-items: center;
+letter-spacing: -0.01em;
+
+/* Primary Colors / Text Gray */
+
+color: #707070;
+
+
+/* Inside auto layout */
+
+flex: none;
+order: 1;
+flex-grow: 0;
+margin: 0;
+}
+.slikeC{
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    margin: 0;
+    gap:0px;
+}
+.Cabi{
+    display: flex;
+    flex-direction: column;
+    gap:20px;
+}
+.FIMG{
+    margin-top: 256px;
+}
+.FIMG h1{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 500;
+font-size: 54px;
+line-height: 110%;
+/* or 59px */
+
+display: flex;
+align-items: center;
+text-align: center;
+color: #000000;
+margin-left: 561px;
+margin-top: 0;
+margin-bottom: 0;
+}
+.zadnjeS{
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    gap:0;
+    margin-left: 200px;
+}
+.zadnjeS1{
+    margin-top: 88px;
+    margin-left: 236px;
+    display: flex;
+    flex-direction: row;
+    padding: 0;
+    gap:132px;
+}
+
+.zadnjeS2{
+    margin-top: 201px;
+    margin-left: 64px;
+    display: flex;
+    flex-direction: row;
+    gap:132px;
+}
+.zadnjeS3{
+    background-image: url(/Peti/img/zadnjeS5.svg);
+    width: 568px;
+height: 376px;
+margin-top: 256px;
+margin-left: 436px;
+}
+.zadnjeS h4{
+    margin: 0;
+    font-family: 'Rische';
+    width: 368px;
+height: 104px;
+font-style: normal;
+font-weight: 400;
+font-size: 38px;
+line-height: 52px;
+/* or 137% */
+
+display: flex;
+align-items: center;
+
+color: #000000;
+}
+.zadnjeS2v2{
+    display: flex;
+    flex-direction: column;
+    gap:219px;
+    padding: 0;
+}
+.zadnjeS4{
+    display: flex;
+    flex-direction: row;
+    gap:132px;
+    margin-left: 237px;
+    margin-top: 218px;
+}
+.zadnjeS4v2{
+    display: flex;
+    flex-direction: column;
+    gap:139px;
+}
+.zadnjeS5{
+    margin-top: 200px;
+    display: flex;
+    flex-direction: row;
+    gap:132px;
+    margin-left: 236px;
+}
+
+.slika1{
+    background-image: url(/Peti/img/zadnjeS1.svg);
+    width: 268px;
+height: 440px;
+}
+.slika2{
+        margin-top: 161px;
+        background-image: url(/Peti/img/zadnjeS2.svg);
+        width: 476px;
+height: 540px;
+}
+.slika3{
+    background-image: url(/Peti/img/zadnjeS3.svg);
+    width: 640px ;
+    height: 640px;
+}
+.slika4{
+    width: 326px;
+height: 460px;
+background-image: url(/Peti/img/zadnjeS4.svg);
+}
+.slika5{
+    width: 467px;
+height: 295px;
+background-image: url(/Peti/img/zadnjeS6.svg);
+}
+
+.slika6{
+    width: 468px;
+height: 640px;
+background-image: url(/Peti/img/zadnjeS7.svg);
+}
+.slika7{
+    width: 568px;
+height: 340px;
+background-image: url(/Peti/img/zadnjeS8.svg);
+}
+.slika8{
+    width: 368px;
+height: 244px;
+background-image: url(/Peti/img/zadnjeS9.svg);
+    margin-top: 183px;
+}
+.four{
+    margin-top: 180px;
+    height: 100vh;
+    width: 1920px;
+    background-color: rgba(1, 49, 170, 0.8);
+    backdrop-filter: blur(40px);
+}
+
+.donji{
+    margin-top: 120px;
+    margin-left:373px;
+}
+.zadnje{
+    height: 215px;
+width: 1173px;
+
+    margin-top: 180px;
+    margin-left:363px;
+    display: flex;
+    flex-direction: row;
+}
+.zadnje h3{
+    font-family: 'Rische';
+font-style: normal;
+font-weight: 400;
+font-size: 36px;
+line-height: 130%;
+/* or 47px */
+margin-top: 0px;
+    margin-bottom: 20px;
+
+color: #FFFFFF;
+}
+.zadnje ul{
+    padding: 0;
+    margin-top: 0px;
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 300;
+    font-size: 25px;
+    line-height: 170%;
+    color: #FFFFFF;
+    list-style: none;
+}
+.zadnje p{
+    font-family: 'Work Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 21px;
+    letter-spacing: 0.27em;
+    text-transform: uppercase;
+    color: #FFFFFF;
+    margin-top: 0px;
+}
+.prvo{
+    width: 296px;
+}
+.drugo{
+    margin-left:240px;
+}
+.trece{
+    width:215px;
+    margin-left:275px;
+}
+.zadnje2{
+    margin-left:370px;
+    margin-top:180px;
+    display: flex;
+    flex-direction: row;
+}
+.zadnje2 h4{
+    font-family: 'Rische';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: 0.04em;
+    color: #FFFFFF;
+    margin-top: 0px;
+    margin-bottom: 16px;
+}
+.ono{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px;
+    gap: 60px;
+    margin-left: 395px;
+}
+.ono h5{
+    font-family: 'Work Sans';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 10px;
+    line-height: 25px;
+    /* identical to box height, or 250% */
+    
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    margin-top: 0px;
+    margin-bottom: 0;
+    color: #FFFFFF;
+}
+.zadnje2::before{
+    content: " ";
+    position: absolute;
+    margin-top: -60px;
+    width:1166px;
+    
+    border: 1px solid #4B68B1;
+}
+@media only screen and (max-width: 1440px) {
+    .four {
+        width: 1440px;
+    }
+    .zadnje{
+        margin-left: 131px;
+    }
+    .donji{
+        margin-left:131px
+    }
+    .zadnje2{
+        margin-left: 138px;
+    }
+    nav{
+        width: 1440px;
+        height: 108px;
+    }
+    body{
+        margin:0;
+        width: 1440px;
+        max-width: 1440px;
+
+    }
+    .div2{
+        margin-left: 137px;
+    }
+    .nav2 h5::after {
+        left: 137px;
+    }
+    .div33 {
+        width: 1303px;
+        height: 400px;
+    }
+    .nav3::after {
+        left: 137px;
+    }
+    .slika{
+        left: 904px;
+    }
+    .Basic::after {
+        left: 137px;
+    }
+    .tehnical::after {
+        left: 137px;
+    }
+    .blueprint {
+        margin-top: 180px;
+        width: 1440px;
+    }
+    .brod {
+        width: 1168px;
+        height: 339px;
+    }
+    .zadnjeS{
+        margin-left: 0;
+    }
+    .slika3{
+        width: 640px ;
+        height: 640px;
+    }
+    .slika6{
+        width: 468px;
+        height: 640px;
+    }
+    .slika7{
+        width: 568px;
+        height: 340px;
+    }
+    .slika8{
+        width: 368px;
+        height: 244px;
+    }
+}
+@media only screen and (max-width: 1024px) {
+    .four {
+        width: 1024px;
+    }
+    .zadnje{
+        margin-left: 131px;
+        width: 752px;
+    }
+    .drugo{
+        margin-left: 100px;
+    }
+    .trece{
+        margin-left: 115px;
+    }
+    .donji{
+        margin-left:131px
+    }
+    .zadnje2{
+        margin-left: 138px;
+        width: 752px;
+    }
+    .ono{
+        margin-left: 260px;
+    }
+    .zadnje2::before {
+        left: 12.58%;
+        width: 752px;
+    }
+    nav{
+        width: 1024px;
+        height: 108px;
+    }
+    body{
+        margin:0;
+        width: 1024px;
+        max-width: 1024px;
+
+    }
+    .div2{
+        margin-left: 87px;
+    }
+    .div33 {
+        width: 937px;
+        height: 400px;
+    }
+    .nav2 h5::after {
+        width: 477px;
+        left: 87px;
+
+    }
+    .nav3::before {
+        width: 477px;
+    }
+    .slika{
+        width: 443px;
+        height: 490px;
+        background-position: center;
+        border-radius: 408.761px 408.761px 0px 0px;
+
+    }
+    .Crew::after {
+        width: 382px;
+    }
+    .Basic::after {
+        width: 477px;
+        left: 87px;
+    }
+    .tehnical::after {
+        left: 87px;
+        width: 477px;
+    }
+    .blueprint {
+        margin-top: 180px;
+        width: 1024px;
+    }
+    .brod {
+        width: 834px;
+        height: 242px;
+    }
+    .nav3 {
+        width: 500px;
+    }
+    
+    .nav3::after {
+        left: 87px;
+        width: 500px;
+    }
+    .B {
+        width: 834px;
+    }
+    .brodS {
+        width: 548px;
+        height: 362px;
+        background-size: cover;
+    }
+    .boats2 {
+        gap: 22px;
+    }
+    .brodS1 {
+        background-image: url(/Peti/img/brodS1.svg);
+        width: 262px;
+        height: 170px;
+        background-size: cover;
+    }
+    .brodS2 {
+        width: 262px;
+        height: 170px;
+        background-size: cover;
+    }
+    .all {
+        margin-top: 104px;
+        margin-left: 84px;
+    }
+    .C {
+        width: 834px;
+    }
+    .Cabins {
+        gap: 22px;
+    }
+    .Cabins1 {
+        width: 262px;
+        height: 157px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins2 {
+        width: 262px;
+        height: 157px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins3 {
+        width: 262px;
+        height: 157px;
+        background-size: cover;
+    }
+    .FIMG h1 {
+        margin-left: 400px;
+    }
+    .zadnjeS1 {
+        margin-left: 140px;
+        gap: 94px;
+    }
+    .zadnjeS2 {
+        margin-left: 44px;
+        gap: 94px;
+    }
+    .slika3{
+        width: 457px ;
+        height: 457px;
+    }
+    .zadnjeS2v2 {
+        gap: 156px;
+    }
+    .zadnjeS3 {
+        width: 405px;
+        height: 268px;
+        margin-left: 311px;
+    }
+    .zadnjeS4 {
+        gap: 94px;
+        margin-left: 44px;
+    }
+    .slika6{
+        width: 334px;
+        height: 457px;
+    }
+    .zadnjeS5 {
+        gap: 94px;
+        margin-left: 44px;
+    }
+    .slika7{
+        width: 405px;
+        height: 242px;
+    }
+    .slika8{
+        width: 262px;
+        height: 174px;
+    }
+    .ah {
+        width: 834px;
+    }
+    .Ship {
+        width: 830px;
+        gap: 48px;
+    }
+    
+}
+@media only screen and (max-width: 768px) {
+    .hide .sele1::before {
+        margin-left:0px;
+    }
+    .hide2 .sele1::before {
+        margin-left:162px;
+    }
+    .hide3 .sele1::before {
+        margin-left:330px;
+    }
+    .hide4 .sele1::before {
+        margin-left: 498px; 
+    }
+    .four {
+        width: 768px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 64px;
+        width: 632px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 7.58%;
+        margin-top: -50px;
+        width: 632px;
+    }
+    .donji{
+        margin-left:64px
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 64px;
+        width: 632px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+    .div33 {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: auto;
+        gap: 80px;
+    }
+    .div31 {
+        display: flex;
+        flex-direction: column;
+        margin-left: 73px;
+        width: 622px;
+        gap: 96px;
+    }
+    nav{
+        width: 768px;
+        height: 108px;
+    }
+    body{
+        margin:0;
+        width: 768px;
+        max-width:768px;
+
+    }
+    .nav3 {
+        width: 600px;
+    }
+    .div1 {
+        width: 440px;
+        height: 186px;
+        margin-top: 200px;
+        margin-left: 64px;
+    }
+    .blueprint2 {
+        gap: 32px;
+        width: 622px;
+        height: 24px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .div1 h2 {
+        width: 440px;
+        height: fit-content;
+    }
+    
+    .div2 {
+        margin-left: 0px;
+    }
+    .nav2 h5::after {
+        width: 477px;
+        left: 73px;
+
+    }
+    .nav3::before {
+        width: 0px;
+    }
+    .nav3::after {
+        width: 600px;
+
+    }
+    .slika {
+        width: 622px;
+        height: 661px;
+        margin: 0;
+        border-radius: 408.761px 408.761px 0px 0px;
+    }
+    .Crew::after {
+        width: 382px;
+    }
+    .Basic::after {
+        width: 477px;
+        left: 73px;
+    }
+    .tehnical::after {
+        left: 73px;
+        width: 477px;
+    }
+    .blueprint {
+        margin-top: 180px;
+        width: 768px;
+    }
+    .brod {
+        width: 622px;
+        height: 180px;
+    }
+    .sele1::before {
+        width: 112px;
+    }
+    .nav3::after {
+        left: 73px;
+    }
+    .B {
+        width: 622px;
+    }
+    .boats {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+    .boats2 {
+        flex-direction: row;
+        gap: 22px;
+    }
+    .ah {
+        width: 622px;
+    }
+    .Ship {
+        width: 622px;
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .brodS {
+        width: 622px;
+        height: 362px;
+        background-size: cover;
+    }
+    .brodS1 {
+        background-image: url(/Peti/img/brodS1.svg);
+        width: 300px;
+        height: 170px;
+        background-size: cover;
+        background-position: center;
+    }
+    .brodS2 {
+        width: 300px;
+        height: 170px;
+        background-size: cover;
+        background-position: center;
+    }
+    .all {
+        margin-top: 104px;
+        margin-left: 118px;
+    }
+    .C {
+        width: 632px;
+    }
+    .Cabins {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+    .Cabins1 {
+        width: 632px;
+        height: 378px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins2 {
+        width: 632px;
+        height: 378px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins3 {
+        width: 632px;
+        height: 378px;
+        background-size: cover;
+    }
+    .FIMG h1 {
+        margin-left: 140px;
+    }
+    .zadnjeS {
+        display: flex;
+        flex-direction: column;
+        width: 622px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0;
+        gap: 64px;
+    }
+    .zadnjeS1 {
+        margin-left: 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+    }
+    .zadnjeS1v2 {
+        margin-top: 0;
+    }
+    .zadnjeS h4 {
+        margin: 0;
+        width: 0;
+        height: 0;
+        font-size: 0px;
+    }
+    .zadnjeS2 {
+        margin: 0;
+        gap: 64px;
+        display: flex;
+        flex-direction: column;
+    }
+    .slika3{
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .slika4{
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .slika5{
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .zadnjeS2v2 {
+        gap: 0px;
+    }
+    
+    .zadnjeS3 {
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+        margin: 0;
+    }
+    .zadnjeS4 {
+        gap: 64px;
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+    }
+    .slika1 {
+        background-image: url(/Peti/img/zadnjeS1.svg);
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .slika2 {
+        margin-top: 0px;
+        background-image: url(/Peti/img/zadnjeS2.svg);
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .zadnjeS4v2 {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+    .slika6{
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .zadnjeS5 {
+        gap: 64px;
+        margin-left: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .slika7{
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+    .slika8{
+        margin-top: 0;
+        width: 632px;
+        background-size: cover;
+        height: 440px;
+        background-position: center;
+    }
+
+}
+
+@media only screen and (max-width: 425px) {
+    .hide .sele1::before {
+        margin-left:0px;
+        width: 16px;
+    }
+    .hide2 .sele1::before {
+        margin-left:0px;
+        width: 16px;
+    }
+    .hide3 .sele1::before {
+        margin-left:0px;
+        width: 16px;
+    }
+    .hide4 .sele1::before {
+        margin-left:0px;
+        width: 16px;
+    }
+    .four {
+        width: 425px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 30px;
+        width: 360px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 3.58%;
+        width: 360px;
+    }
+    .donji{
+        margin-left: 30px;
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 30px;
+        width: 360px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+    .overlay {}
+  .overlay a {font-size: 35px}
+  .overlay .closebtn {
+  font-size: 40px;
+  top: 15px;
+  right: 35px;
+  }
+    .section1{
+        height: 812px;
+        background-position-x: 75%;
+    }
+    .logo {
+        margin-top: 16px;
+        width: 88.65px;
+        height: 36px;
+    }
+    .FIMG {
+        margin-top: 64px;
+        margin-left: auto;
+        margin-right: auto;
+        width: 353px;
+    }
+    .menu1 {
+        margin: 0;
+        width: 0;
+        height: 0;
+        font-weight: 0;
+        font-size: 0px;
+        
+    }
+    .Basic2 {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+    .Crew2 {
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+    }
+    .flex1 {
+        margin-top: 32px;
+        margin-left: 24px;
+    }
+    .div33 {
+        display: flex;
+        flex-direction: column;
+        height: auto;
+        width: auto;
+        gap: 80px;
+    }
+    .div31 {
+       margin-left: auto;
+       margin-right: auto;
+        width: 353px;
+        gap: 96px;
+    }
+    .nav2 h2 {
+        font-size: 42px;
+    }
+    nav{
+        width: 425px;
+        height: 76px;
+    }
+    body{
+        margin:0;
+        width: 425px;
+        max-width:425px;
+
+    }
+    .nav3 {
+        width: 353px;
+    }
+    .div1 {
+        width: 353px;
+        height: 250px;
+        margin-top: 240px;
+        margin-left: 36px;
+    }
+    .div1 h2 {
+        width: 353px;
+        height: fit-content;
+        font-size: 42px;
+    }
+    .scroly {
+        position: absolute;
+        width: 0px;
+        height: 0px;
+        left: 0;
+        bottom: 0;
+    }
+    .blueprint2 {
+        gap: 6px;
+        width: 51.43px;
+        height: 6px;
+        margin-left: auto;
+        margin-right: auto;
+            margin-top: 0px;
+        
+    }
+    
+    
+    .div2 {
+        margin-left: 0px;
+        margin-top: 60px;
+    }
+    .nav2 h5::after {
+        width: 353px;
+        left: 36px;
+        top: auto;
+    margin-top: 80px;
+    }
+
+    .nav3::after {
+        width: 353px;
+        left: 36px;
+
+    }
+    .slika {
+        width: 353px;
+        height: 373px;
+        margin: 0;
+        border-radius: 408.761px 408.761px 0px 0px;
+        background-size: contain;
+
+    }
+    .Crew::after {
+        width: 0px;
+        left: 36px;
+        border: none;
+    }
+    .Basic::after {
+        width: 353px;
+        left: 36px;
+    }
+    .tehnical::after {
+        width: 353px;
+        left: 36px;
+    }
+    .blueprint {
+            margin-top: 128px;
+            width: 401px;
+            margin-left: auto;
+    margin-right: auto;
+        
+    }
+    .blueprint2 .sele1 {
+        margin: 0;
+        width: 16px;
+        font-size: 0px;
+    }
+    .blueprint2 h4{
+        margin: 0;
+        width: 6px;
+        font-size: 0px;
+    }
+    .sele1 h4::before {
+        content: "";
+        margin-top: 42px;
+        position: absolute;
+        border: 1px solid #0047FF;
+        width: 16px;
+        height: 6px;
+        background: #0047FF;
+        border-radius: 8px;
+    }
+    .blueprint2 h4::before{
+        content: "";
+    margin-top: 42px;
+    position: absolute;
+    border: 1px solid #0047FF;
+    width: 6px;
+    height: 6px;
+
+background: #0047FF;
+border-radius: 8px;
+    }
+    
+    .brod {
+        width: 401px;
+        height: 180px;
+    }
+    .sele1::before {
+        width: 112px;
+    }
+    .B {
+        width: 353px;
+    }
+    .boats {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+    .boats2 {
+        flex-direction: column;
+        gap: 32px;
+    }
+    .ah {
+        width: 353px;
+    }
+    .Ship {
+        width: 353px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .brodS {
+        width: 353px;
+        height: 504px;
+        background-size: cover;
+    background-position: center;
+    }
+    .brodS1 {
+        background-image: url(/Peti/img/brodS1.svg);
+        width: 353px;
+        height: 237px;
+        background-size: cover;
+        background-position: center;
+    }
+    .brodS2 {
+        width: 353px;
+        height: 237px;
+        background-size: cover;
+        background-position: center;
+    }
+    .all {
+        margin-top: 172px;
+        margin-left: 171px;
+    }
+    .C {
+        width: 353px;
+    }
+    .Cabins {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+    }
+    .Cabin {
+        display: flex;
+        flex-direction: column;
+        gap: 32px;
+        padding: 0;
+    }
+    .Cabins1 {
+        width: 353px;
+        height: 237px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins2 {
+        width: 353px;
+        height: 237px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins3 {
+        width: 353px;
+        height: 237px;
+        background-size: cover;
+    }
+    .FIMG h1 {
+        margin-left: 0px;
+    text-align: inherit;
+    }
+    .zadnjeS {
+        display: flex;
+        flex-direction: column;
+        width: 353px;
+        margin-left: auto;
+        margin-right: auto;
+        padding: 0;
+        gap: 64px;
+    }
+    .zadnjeS1 {
+        margin-left: 0px;
+        display: flex;
+        flex-direction: column;
+        gap: 64px;
+    }
+    .zadnjeS1v2 {
+        margin-top: 0;
+    }
+    .zadnjeS h4 {
+        margin: 0;
+        width: 0;
+        height: 0;
+        font-size: 0px;
+    }
+    .zadnjeS2 {
+        margin: 0;
+        gap: 64px;
+        display: flex;
+        flex-direction: column;
+    }
+    .slika3{
+        width: 353px;
+        height: 504px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika4{
+        background-size: cover;
+        width: 353px;
+        height: 504px;
+        background-position: center;
+    }
+    .slika5{
+        background-size: cover;
+        width: 353px;
+        height: 504px;
+        background-position: center;
+    }
+    .zadnjeS2v2 {
+        gap: 0px;
+    }
+    
+    .zadnjeS3 {
+        background-size: cover;
+        width: 353px;
+        height: 504px;
+        background-position: center;
+        margin: 0;
+    }
+    .zadnjeS4 {
+        gap: 64px;
+        margin-left: 0;
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+    }
+    .slika1 {
+        background-image: url(/Peti/img/zadnjeS1.svg);
+        width: 353px;
+        height: 504px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika2 {
+        margin-top: 0px;
+        background-image: url(/Peti/img/zadnjeS2.svg);
+        width: 353px;
+        height: 504px;
+        background-size: cover;
+        background-position: center;
+    }
+    .zadnjeS4v2 {
+        display: flex;
+        flex-direction: column;
+        gap: 0px;
+    }
+    .slika6{
+        background-size: cover;
+        width: 353px;
+        height: 504px;
+        background-position: center;
+    }
+    .zadnjeS5 {
+        gap: 64px;
+        margin-left: 0;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }
+    .slika7{
+        width: 353px;
+        height: 504px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika8{
+        margin-top: 0;
+        background-size: cover;
+        width: 353px;
+        height: 504px;
+        background-position: center;
+    }
+
+}
+@media only screen and (max-width: 375px) {
+    .four {
+        width: 375px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 24px;
+        width: 327px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 3.58%;
+        width: 327px;
+    }
+    .donji{
+        margin-left: 24px;
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 24px;
+        width: 327px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+    body {
+        margin: 0;
+        width: 375px;
+        max-width: 375px;
+    }
+    .div3 {
+        width: 327px;
+    }
+    nav {
+        width: 375px;
+        height: 76px;
+    }
+    .div1 {
+        width: 327px;
+        height: 250px;
+        margin-top: 240px;
+        margin-left: 24px;
+    }
+    .div31 {
+        margin-left: auto;
+        margin-right: auto;
+        width: 327px;
+        gap: 64px;
+    }
+    .slika {
+        width: 327px;
+        height: 348px;
+        margin: 0;
+        border-radius: 408.761px 408.761px 0px 0px;
+        background-size: contain;
+    }
+    .nav2 h5::after {
+        width: 327px;
+        left: 24px;
+    }
+    .nav3::after {
+        width: 327px;
+        left: 24px;
+    }
+    .Basic::after {
+        width: 327px;
+        left: 24px;
+    }
+    .tehnical::after {
+        width: 327px;
+        left: 24px;
+    }
+    .nav3 {
+        width: 327px;
+    }
+    .blueprint {
+        width: 351px;
+    }
+    .blueprint2 {
+        margin-top: 0px;
+    }
+    .brod {
+        width: 351px;
+        height: 103px;
+    }
+    .B {
+        width: 327px;
+    }
+    .brodS {
+        width: 327px;
+        height: 465px;
+        background-size: cover;
+        background-position: center;
+    }
+    .brodS1 {
+        width: 327px;
+        height: 220px;
+        background-size: cover;
+        background-position: center;
+    }
+    .brodS2 {
+        width: 327px;
+        height: 220px;
+        background-size: cover;
+        background-position: center;
+    }
+    .all {
+        margin-top: 156px;
+        margin-left: 145px;
+    }
+    .ah {
+        width: 327px;
+    }
+    .Ship {
+        width: 327px;
+    }
+    .Cabins1 {
+        width: 327px;
+height: 220px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins2 {
+        width: 327px;
+height: 220px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins3 {
+        width: 327px;
+height: 220px;
+        background-size: cover;
+    }
+    .C {
+        width: 327px;
+    }
+
+    .div1 h2 {
+        width: 327px;
+        height: fit-content;
+    }
+    .FIMG {
+        width: 327px;
+    }
+    .zadnjeS {
+        width: 327px;
+    }
+    .slika3{
+        width: 327px;
+        height: 465px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika4{
+        background-size: cover;
+        width: 327px;
+        height: 465px;
+        background-position: center;
+    }
+    .slika5{
+        background-size: cover;
+        width: 327px;
+        height: 465px;
+        background-position: center;
+    }
+    .zadnjeS3 {
+        background-size: cover;
+        width: 327px;
+        height: 465px;
+        background-position: center;
+        margin: 0;
+    }
+    .slika1 {
+        background-image: url(/Peti/img/zadnjeS1.svg);
+        width: 327px;
+        height: 465px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika2 {
+        margin-top: 0px;
+        background-image: url(/Peti/img/zadnjeS2.svg);
+        width: 327px;
+        height: 465px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika6{
+        background-size: cover;
+        width: 327px;
+        height: 465px;
+        background-position: center;
+    }
+    .slika7{
+        width: 327px;
+        height: 465px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika8{
+        margin-top: 0;
+        background-size: cover;
+        width: 327px;
+        height: 465px;
+        background-position: center;
+    }
+}
+@media only screen and (max-width: 320px) {
+    .section1{
+        height: 796px;
+    }
+    body {
+        margin: 0;
+        width: 320px;
+        max-width: 320px;
+    }
+    .items h4{
+    font-size: 12px;
+    }
+    .div3 {
+        width: 272px;
+        height: 60px;
+    }
+    nav {
+        width: 320px;
+        height: 76px;
+    }
+    .div5 {
+        gap: 16px;
+        width: 272px;
+        height: 64px;
+    }
+    
+    .div1 {
+        width: 272px;
+        height: 250px;
+        margin-top: 240px;
+        margin-left: 24px;
+    }
+    .div31 {
+        margin-left: auto;
+        margin-right: auto;
+        width: 272px;
+        gap: 64px;
+    }
+    .slika {
+        width: 272px;
+        height: 348px;
+        margin: 0;
+        border-radius: 408.761px 408.761px 0px 0px;
+        background-size: contain;
+    }
+    .nav2 h5::after {
+        width: 272px;
+        left: 24px;
+    }
+    .nav3::after {
+        width: 272px;
+        left: 24px;
+    }
+    .Basic::after {
+        width: 272px;
+        left: 24px;
+    }
+    .tehnical::after {
+        width: 272px;
+        left: 24px;
+        margin-top: 56px;
+    }
+    .nav3 {
+        width: 272px;
+    }
+    .blueprint {
+        width: 296px;
+    }
+    .blueprint2 {
+        margin-top: 0px;
+    }
+    .brod {
+        width: 296px;
+        height: 103px;
+    }
+    .B {
+        width: 272px;
+    }
+    .brodS {
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .brodS1 {
+        width: 272px;
+        height: 220px;
+        background-size: cover;
+        background-position: center;
+    }
+    .brodS2 {
+        width: 272px;
+        height: 220px;
+        background-size: cover;
+        background-position: center;
+    }
+    .all {
+        margin-top: 156px;
+        margin-left: 90px;
+    }
+    .ah {
+        width: 272px;
+    }
+    .Ship {
+        width: 272px;
+    }
+    .Cabins1 {
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins2 {
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .Cabins3 {
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+    }
+    .C {
+        width: 272px;
+    }
+
+    .div1 h2 {
+        width: 272px;
+        height: fit-content;
+    }
+    .FIMG {
+        width: 272px;
+    }
+    .zadnjeS {
+        width: 272px;
+    }
+    .slika3{
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika4{
+        background-size: cover;
+        width: 272px;
+        height: 388px;
+        background-position: center;
+    }
+    .slika5{
+        background-size: cover;
+        width: 272px;
+        height: 388px;
+        background-position: center;
+    }
+    .zadnjeS3 {
+        background-size: cover;
+        width: 272px;
+        height: 388px;
+        background-position: center;
+        margin: 0;
+    }
+    .slika1 {
+        background-image: url(/Peti/img/zadnjeS1.svg);
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika2 {
+        margin-top: 0px;
+        background-image: url(/Peti/img/zadnjeS2.svg);
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika6{
+        background-size: cover;
+        width: 272px;
+        height: 388px;
+        background-position: center;
+    }
+    .slika7{
+        width: 272px;
+        height: 388px;
+        background-size: cover;
+        background-position: center;
+    }
+    .slika8{
+        margin-top: 0;
+        background-size: cover;
+        width: 272px;
+        height: 388px;
+        background-position: center;
+    }
+    .four {
+        width: 320px;
+        height: 1300px;
+    }
+    .zadnje{
+        margin-top: 120px;
+        margin-left: 24px;
+        width: 272px;
+        height: 597px;
+        flex-direction: column;
+    }
+    .zadnje2 h4 {
+        font-size: 24px;
+    }
+    .drugo{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .trece{
+        margin-top: 64px;
+        margin-left: 0px;
+    }
+    .zadnje2::before {
+        left: 3.58%;
+        width: 272px;
+    }
+    .donji{
+        margin-left: 24px;
+    }
+    .zadnje2{
+        margin-top: 88px;
+        margin-left: 24px;
+        width: 272px;
+        flex-direction: column;
+    }
+    .ono{
+        margin-top: 32px;
+        margin-left: 0px;
+        flex-direction: column;
+        gap:8px;
+    }
+}
+
+
